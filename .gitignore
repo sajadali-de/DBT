@@ -1,0 +1,25 @@
+
+target/
+dbt_packages/
+logs/
+.env
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
+
+# Databricks credentials and profiles
+profiles.yml
+profilePS.yml
+.user.yml
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
